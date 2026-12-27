@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <title>TETRIS GAMES WITH JAVASCRIPT</title>
-    <link rel="stylesheet" type="text/css" href="style.css" />
     <link rel="stylesheet" href="style.css">
     <link href='https://fonts.googleapis.com/css?family=Rubik' rel='stylesheet'>
     <style>
@@ -13,7 +12,8 @@
     </style>
   </head>
   <body>
-    <div id="tetris">
+    <main id="tetris">
+      <h1 class="sr-only">Tetris</h1>
       <div id="info">
         <div id="next_shape"></div>
         <p id="level">Level: <span></span></p>
@@ -24,7 +24,7 @@
         <p class="red">Press the Esc button to pause<span></span></p>
       </div>
       <div id="canvas"></div>
-    </div>
+    </main>
     <script type="text/javascript" src="script.js"></script>
   </body>
 </html>
